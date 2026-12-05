@@ -2,7 +2,7 @@
 
 **Blessing Muchirahondo: session musician, photographer and videographer in Johannesburg, South Africa.**
 
-Live site: [blvssng.github.io](https://blvssng.github.io)
+Live site: [blvssng.github.io/Visualjournal](https://blvssng.github.io/Visualjournal/)
 
 ---
 
@@ -39,7 +39,7 @@ Music comes first because producers want to hear what you have done before anyth
 
 I want this portfolio to do one job: make it easy for someone to hear and see what I can do, then get in touch.
 
-As a session musician, I want producers and artists to be able to book me for piano, bass and guitar parts. As a photographer and videographer, I want brands and agencies to see the same attention to detail in my images that I bring to a take.
+As a session musician, I want producers and artists to be able to book me for piano, bass and guitar parts. As a photographer and videographer, I want brands and agencies to see the same attention to detail in still and moving work.
 
 Music and visuals are one practice for me. The two taglines say it: *One Note At A Time* and *One Pixel At A Time.*
 
